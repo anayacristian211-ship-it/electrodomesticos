@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Registro</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>Crear Cuenta</h1>
+        <p>Completa el formulario para registrarte.</p>
+
+        <form id="registro">
+
+            <div class="input-box">
+                <label>Nombre Completo</label>
+                <input type="text" id="nombre" placeholder="Juan Pérez">
+            </div>
+
+            <div class="input-box">
+                <label>Correo Electrónico</label>
+                <input type="email" id="correo" placeholder="correo@ejemplo.com">
+            </div>
+
+            <div class="input-box">
+                <label>Contraseña</label>
+                <input type="password" id="password" placeholder="********">
+            </div>
+
+            <div class="input-box">
+                <label>Confirmar Contraseña</label>
+                <input type="password" id="confirmar" placeholder="********">
+            </div>
+
+            <button type="submit">
+                Registrarse
+            </button>
+
+            <p id="mensaje"></p>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
